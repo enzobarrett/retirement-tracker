@@ -7,7 +7,7 @@ const accounts = [
     },
     {
         name: "Enzo",
-        value: 3288,
+        value: 3305,
         color: "#4FAD63",
         image: "/Enzo.png",
     },
